@@ -1,0 +1,42 @@
+# SmartAttend v2.0 – Python Dependencies
+# ─────────────────────────────────────────────────────────────
+# IMPORTANT: Install in this exact order to avoid conflicts
+# Run:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Core UI (tkinter is built-in with Python)
+Pillow>=10.0.0
+
+# Database
+mysql-connector-python>=8.0.0
+
+# ── Computer Vision ───────────────────────────────────────────
+# YOU MUST UNINSTALL opencv-python first if installed:
+#   pip uninstall opencv-python -y
+# Then install contrib (includes cv2.face LBPH recognizer):
+opencv-contrib-python>=4.8.0
+
+# Anti-Spoofing / Liveness detection
+mediapipe>=0.10.0
+
+# Charts / Analytics
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# PDF Reports
+fpdf2>=2.7.0
+
+# WhatsApp Alerts (optional)
+pywhatkit>=5.4.0
+
+# Voice Announcements (optional)
+pyttsx3>=2.90
+
+# QR Code Attendance
+qrcode[pil]>=7.4.0
+
+# ML Absence Prediction
+scikit-learn>=1.3.0
+
+# Optional: Student Web Portal
+Flask>=3.0.0
